@@ -24,6 +24,7 @@ Methodology
 Results - Best Model: Random Forest (Threshold = 0.30)
 
 | Metric | Score |
+| :--- | :--- |
 | Accuracy | 99.97% |
 | ROC-AUC | 0.977 |
 | PR-AUC | 0.819 |
