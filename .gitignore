@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - do NOT upload
+*.csv
+*.xlsx
+*.parquet
+data/
+
+# Outputs from your app
+credit_risk_predictions.csv
+outputs/
+results/
+*.log
+
+# Secrets - never upload
+.env
+*.key
+*.pem
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
